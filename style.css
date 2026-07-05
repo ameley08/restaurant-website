@@ -1,0 +1,119 @@
+html{
+    font-size: 16px;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Navigation */
+nav{
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+/* General section styling */
+section{
+    border: 1px solid gray;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+/* Header Section */
+.header{
+    text-align: center;
+}
+
+.header h1{
+    font-size: 40px;
+}
+
+.header p{
+    font-size: 20px;
+}
+
+/* Welcome Section */
+.welcome img{
+    width: 60%;
+    margin-top: 10px;
+}
+
+/* About Section */
+.about h1{
+    font-size: 32px;
+}
+
+.about p{
+    font-size: 18px;
+}
+
+/* Menu Section */
+.menu h2{
+    font-size: 32px;
+}
+
+.menu h3{
+    color: darkred;
+}
+
+.menu li{
+    background: lightyellow;
+    padding: 8px;
+    margin: 5px;
+}
+
+/* Gallery */
+.gallery img{
+    width: 200px;
+    margin: 10px;
+    border: 2px solid black;
+    padding: 5px;
+}
+
+/* Contact */
+.contact p{
+    font-size: 18px;
+}
+
+/* Reservation form */
+.reservation input,
+.reservation textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+}
+
+.reservation button{
+    padding: 10px 20px;
+    margin-right: 10px;
+}
+
+/* Footer */
+.footer{
+    text-align: center;
+    background: black;
+    color: white;
+}
+
+.footer a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
